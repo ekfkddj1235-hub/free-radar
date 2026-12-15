@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>오늘의 공짜 레이더</title>
+  <meta name="description" content="로그인·본인인증 없이 1분 컷으로 끝나는 공식 기프티콘 이벤트를 매일 18:30에 자동 정리합니다." />
+  <meta name="theme-color" content="#121316" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --surface-2: #efede6;
+      --charcoal: #14161b;
+      --text: #14161b;
+      --muted: #666a73;
+      --border: #e4e1d8;
+      --accent: #f94e1f;
+      --accent-soft: rgba(249, 78, 31, 0.1);
+      --urgent: #dc2626;
+      --urgent-soft: rgba(220, 38, 38, 0.1);
+      --ok: #15803d;
+      --ok-soft: rgba(21, 128, 61, 0.1);
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0f12;
+        --surface: #17191f;
+        --surface-2: #22252e;
+        --charcoal: #1c1e26;
+        --text: #f4f4f5;
+        --muted: #9ca3af;
+        --border: #282c36;
+        --accent: #ff6b42;
+        --accent-soft: rgba(255, 107, 66, 0.15);
+        --urgent: #f87171;
+        --urgent-soft: rgba(248, 113, 113, 0.15);
+        --ok: #4ade80;
+        --ok-soft: rgba(74, 222, 128, 0.15);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 16px 16px calc(40px + env(safe-area-inset-bottom));
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+
+    /* Hero */
+    .hero {
+      background: var(--charcoal);
+      color: #fff;
+      border-radius: 20px;
+      padding: 22px 20px;
+      margin-bottom: 16px;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .badge-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ff7a55;
+      background: rgba(255, 107, 66, 0.16);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .dot {
+      width: 6px; height: 6px; border-radius: 50%; background: #ff6b42;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+    .hero-date { font-size: 12px; color: #9ca3af; }
+    .hero h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .hero p { font-size: 13px; color: #cbd5e1; }
+    .hero-actions {
+      margin-top: 14px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .btn-bulk {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .stat-pill {
+      font-size: 12px;
+      color: #e2e8f0;
+      background: rgba(255,255,255,0.08);
+      padding: 7px 12px;
+      border-radius: 10px;
+    }
+
+    /* Controls */
+    .controls {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      flex: 1;
+    }
+    .tab {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+    }
+    .tab.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    .search-box {
+      width: 100%;
+      max-width: 240px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      font-family: inherit;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: opacity .15s;
+    }
+    .card.done { opacity: 0.55; }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .dday {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+    .dday.urgent { background: var(--urgent-soft); color: var(--urgent); }
+    .source { font-size: 11px; color: var(--muted); text-align: right; }
+    .title { font-size: 15px; font-weight: 700; line-height: 1.38; }
+    .prize { font-size: 13px; font-weight: 600; color: var(--accent); }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tag {
+      font-size: 11px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+    .tag.answer {
+      background: var(--ok-soft);
+      color: var(--ok);
+      font-weight: 600;
+    }
+    .card-actions {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      gap: 6px;
+    }
+    .btn-go {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      background: var(--charcoal);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 9px 10px;
+      border-radius: 10px;
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn-go { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    }
+    .btn-sub {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn-check.is-done {
+      background: var(--ok-soft);
+      color: var(--ok);
+      border-color: transparent;
+    }
+
+    /* Monetization section */
+    .picks-section {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .picks-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .picks-head h2 { font-size: 15px; font-weight: 800; }
+    .picks-notice { font-size: 11px; color: var(--muted); }
+    .picks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 10px;
+    }
+    .pick-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface-2);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .pick-badge { font-size: 11px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+    .pick-title { font-size: 13px; font-weight: 700; margin-bottom: 2px; }
+    .pick-price { font-size: 12px; color: var(--muted); }
+
+    .ebook-banner {
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+      background: var(--accent-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .ebook-banner strong { font-size: 13px; display: block; }
+    .ebook-banner span { font-size: 12px; color: var(--muted); }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--charcoal);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s;
+      z-index: 50;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <span class="badge-live"><span class="dot"></span> 매일 18:30 업데이트</span>
+        <span class="hero-date" id="updated-at">불러오는 중...</span>
+      </div>
+      <h1>오늘의 공짜 기프티콘 레이더</h1>
+      <p id="hero-sub">로그인·본인인증 없이 1분 안에 끝나는 공식 이벤트만 매일 자동 수집</p>
+      <div class="hero-actions">
+        <button class="btn-bulk" onclick="copyAllForPickle()">🤖 미완료 전부 AI 비서한테 시키기 (복사)</button>
+        <span class="stat-pill" id="stat-pill">남은 이벤트 0건</span>
+      </div>
+    </section>
+
+    <div class="controls">
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-filter="all">전체</button>
+        <button class="tab" data-filter="urgent">마감 임박</button>
+        <button class="tab" data-filter="quiz">정답 있는 퀴즈</button>
+        <button class="tab" data-filter="todo">미완료만</button>
+      </div>
+      <input class="search-box" id="search" type="search" placeholder="기관, 경품 검색..." />
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <section class="picks-section" id="picks-section" style="display:none">
+      <div class="picks-head">
+        <h2>🛍️ 오늘의 육아·살림 추천</h2>
+        <span class="picks-notice" id="coupang-notice"></span>
+      </div>
+      <div class="picks-grid" id="picks-grid"></div>
+      <a class="ebook-banner" id="ebook-banner" target="_blank" rel="noopener" style="display:none">
+        <div>
+          <strong id="ebook-title"></strong>
+          <span id="ebook-desc"></span>
+        </div>
+        <span>보러가기 ↗</span>
+      </a>
+    </section>
+
+    <footer id="footer">© 2026 오늘의 공짜 레이더</footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const DONE_KEY = "free_radar_done_v1";
+    let ALL_EVENTS = [];
+    let currentFilter = "all";
+    let searchQuery = "";
+
+    function getDoneMap() {
+      try { return JSON.parse(localStorage.getItem(DONE_KEY) || "{}"); }
+      catch { return {}; }
+    }
+    function setDoneMap(m) {
+      localStorage.setItem(DONE_KEY, JSON.stringify(m));
+    }
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.remove("show"), 2000);
+    }
+
+    function calcDday(ev) {
+      if (!ev.endDate) return { label: ev.dday || "진행중", days: 99, closed: false };
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const [y, m, d] = ev.endDate.split("-").map(Number);
+      const target = new Date(y, m - 1, d);
+      const diff = Math.round((target - today) / 86400000);
+      if (diff < 0) return { label: "마감", days: diff, closed: true };
+      if (diff === 0) return { label: "D-DAY", days: 0, closed: false };
+      return { label: `D-${diff}`, days: diff, closed: false };
+    }
+
+    function toggleDone(id) {
+      const m = getDoneMap();
+      if (m[id]) delete m[id];
+      else m[id] = true;
+      setDoneMap(m);
+      render();
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+        showToast(msg);
+      }
+    }
+
+    function formatForPickle(ev) {
+      const d = calcDday(ev);
+      const tags = (ev.tags || []).join(" · ");
+      return `- [${d.label}] ${ev.title} (${ev.source})\n  경품: ${ev.prize}${tags ? "\n  메모: " + tags : ""}\n  링크: ${ev.url}`;
+    }
+
+    function copyOneForPickle(id) {
+      const ev = ALL_EVENTS.find(x => x.id === id);
+      if (!ev) return;
+      copyText("아래 이벤트 응모해 줘:\n" + formatForPickle(ev), "AI 비서에게 보낼 내용을 복사했어요");
+    }
+
+    function copyAllForPickle() {
+      const done = getDoneMap();
+      const list = ALL_EVENTS.filter(ev => !calcDday(ev).closed && !done[ev.id]);
+      if (!list.length) return showToast("남은 미완료 이벤트가 없어요!");
+      const msg = "아래 미완료 공짜 이벤트들 대신 응모해 줘:\n\n" + list.map(formatForPickle).join("\n\n");
+      copyText(msg, `미완료 ${list.length}건을 복사했어요`);
+    }
+
+    function render() {
+      const done = getDoneMap();
+      const activeList = ALL_EVENTS.map(ev => ({ ...ev, _d: calcDday(ev) })).filter(ev => !ev._d.closed);
+      const todoCount = activeList.filter(ev => !done[ev.id]).length;
+      document.getElementById("stat-pill").textContent = `남은 이벤트 ${todoCount} / ${activeList.length}건`;
+
+      const filtered = activeList.filter(ev => {
+        if (currentFilter === "urgent" && ev._d.days > 3) return false;
+        if (currentFilter === "quiz" && !(ev.tags || []).some(t => t.includes("정답"))) return false;
+        if (currentFilter === "todo" && done[ev.id]) return false;
+        if (searchQuery) {
+          const q = searchQuery.toLowerCase();
+          const hay = `${ev.title} ${ev.source} ${ev.prize} ${(ev.tags || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }).sort((a, b) => a._d.days - b._d.days);
+
+      const grid = document.getElementById("grid");
+      if (!filtered.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:36px 12px;color:var(--muted)">조건에 맞는 이벤트가 없어요.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(ev => {
+        const isDone = !!done[ev.id];
+        const isUrgent = ev._d.days <= 2;
+        const tagsHtml = (ev.tags || []).map(t => {
+          const isAns = t.includes("정답");
+          return `<span class="tag ${isAns ? "answer" : ""}">${t}</span>`;
+        }).join("");
+        return `
+          <article class="card ${isDone ? "done" : ""}">
+            <div class="card-top">
+              <span class="dday ${isUrgent ? "urgent" : ""}">${ev._d.label}</span>
+              <span class="source">${ev.source}</span>
+            </div>
+            <div class="title">${ev.title}</div>
+            <div class="prize">${ev.prize}</div>
+            <div class="tags">${tagsHtml}</div>
+            <div class="card-actions">
+              <a class="btn-go" href="${ev.url}" target="_blank" rel="noopener">바로 응모 ↗</a>
+              <button class="btn-sub" onclick="copyOneForPickle('${ev.id}')">복사</button>
+              <button class="btn-sub btn-check ${isDone ? "is-done" : ""}" onclick="toggleDone('${ev.id}')">${isDone ? "✓ 완료" : "체크"}</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("tabs").addEventListener("click", e => {
+      const btn = e.target.closest(".tab");
+      if (!btn) return;
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentFilter = btn.dataset.filter;
+      render();
+    });
+
+    document.getElementById("search").addEventListener("input", e => {
+      searchQuery = e.target.value.trim();
+      render();
+    });
+
+    async function init() {
+      try {
+        const [evRes, cfgRes] = await Promise.all([
+          fetch("events.json?t=" + Date.now()),
+          fetch("config.json?t=" + Date.now())
+        ]);
+        const evData = await evRes.json();
+        ALL_EVENTS = evData.events || [];
+        document.getElementById("updated-at").textContent = (evData.updatedAt || "") + " 기준";
+
+        if (cfgRes.ok) {
+          const cfg = await cfgRes.json();
+          if (cfg.subtitle) document.getElementById("hero-sub").textContent = cfg.subtitle;
+          if (cfg.owner) document.getElementById("footer").textContent = `© 2026 ${cfg.siteName || "오늘의 공짜 레이더"} · 운영 ${cfg.owner}`;
+          if ((cfg.picks && cfg.picks.length) || cfg.banner) {
+            document.getElementById("picks-section").style.display = "block";
+            document.getElementById("coupang-notice").textContent = cfg.coupangNotice || "";
+            document.getElementById("picks-grid").innerHTML = (cfg.picks || []).map(p => `
+              <a class="pick-card" href="${p.url}" target="_blank" rel="noopener sponsored">
+                <div class="pick-badge">${p.badge}</div>
+                <div class="pick-title">${p.title}</div>
+                <div class="pick-price">${p.price}</div>
+              </a>
+            `).join("");
+            if (cfg.banner && cfg.banner.url) {
+              const b = document.getElementById("ebook-banner");
+              b.style.display = "flex";
+              b.href = cfg.banner.url;
+              document.getElementById("ebook-title").textContent = cfg.banner.label;
+              document.getElementById("ebook-desc").textContent = cfg.banner.desc;
+            }
+          }
+        }
+      } catch (err) {
+        document.getElementById("updated-at").textContent = "불러오기 실패";
+      }
+      render();
+    }
+    init();
+  </script>
+</body>
+</html>
