@@ -1,21 +1,124 @@
 {
-  "updatedAt": "2026-12-16 04:05",
+  "updatedAt": "2026-12-16 18:38",
   "events": [
     {
-      "id": "ev_kocea",
-      "addedAt": "2026-12-15",
-      "title": "한국문화예술교육진흥원 대표누리집 만족도 조사",
-      "source": "한국문화예술교육진흥원 · 네이버폼",
-      "prize": "💳 네이버페이 1만원 100명",
+      "id": "ev_gyeyang",
+      "addedAt": "2026-12-16",
+      "title": "인천 계양구 「함께 만드는 계양 관광」 설문+퀴즈",
+      "source": "인천 계양구 · 네이버폼",
+      "prize": "💳 네이버페이 1만원 100명 · ☕ 투썸 200명",
       "dday": "D-DAY",
       "urgent": true,
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "오늘 23:30 마감",
+        "설문+퀴즈"
+      ],
+      "hint": "정답: 계양아라온 / 아라마루 전망대 / 아라천 디자인큐브 / 진달래 / 계양산 장미원 / 계양산성박물관",
+      "url": "https://form.naver.com/response/1zoq55zrvGV",
+      "endDate": "2026-12-16"
+    },
+    {
+      "id": "ev_hana1q",
+      "addedAt": "2026-12-16",
+      "title": "하나자산운용 1Q ETF 초성 퀴즈",
+      "source": "하나자산운용 · 네이버폼",
+      "prize": "🥤 이디야 딸기주스 100명",
+      "dday": "D-4",
+      "urgent": false,
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "초성 2문항"
+      ],
+      "hint": "정답: 주도산업 · 주주환원",
+      "url": "https://form.naver.com/response/BHYVR6InSQX",
+      "endDate": "2026-12-20"
+    },
+    {
+      "id": "ev_bucheon_pay",
+      "addedAt": "2026-12-16",
+      "title": "부천시 생생부천 부천페이 캐시백 퀴즈",
+      "source": "부천시 · 네이버폼",
+      "prize": "☕ 아메리카노 100명",
+      "dday": "D-4",
+      "urgent": false,
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "퀴즈 2문항"
+      ],
+      "hint": "정답: 2027년 1월 6일 · 쓴 만큼 혜택, 실시간 캐시백 지급",
+      "url": "https://form.naver.com/response/7f6ZRebqA34",
+      "endDate": "2026-12-20"
+    },
+    {
+      "id": "ev_yongin_culture",
+      "addedAt": "2026-12-16",
+      "title": "2026 용인문화재단 5대사업 투표",
+      "source": "용인문화재단 · Google Form",
+      "prize": "🧋 이디야 밀크티 50명",
+      "dday": "D-6",
+      "urgent": false,
       "category": "quick",
       "tags": [
         "로그인 X",
-        "만족도 10문항"
+        "1문항 투표"
       ],
-      "url": "https://form.naver.com/response/J6X1JvxcA6",
-      "endDate": "2026-12-15"
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+      "endDate": "2026-12-22"
+    },
+    {
+      "id": "ev_nps206_chosung",
+      "addedAt": "2026-12-16",
+      "title": "국민연금 웹진 206호 초성 퀴즈",
+      "source": "국민연금공단 · 공식웹",
+      "prize": "☕ 커피 기프티콘 15명",
+      "dday": "D-9",
+      "urgent": false,
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "초성 1문항"
+      ],
+      "hint": "정답: 치매안심재산관리서비스",
+      "url": "https://www.npswebzine.kr/html/vol206/event-02.php",
+      "endDate": "2026-12-25"
+    },
+    {
+      "id": "ev_kr_ox",
+      "addedAt": "2026-12-16",
+      "title": "국가철도공단 「철길로 미래로」 OX 퀴즈",
+      "source": "국가철도공단 · 공식웹",
+      "prize": "💳 네이버페이 2만원권 10명",
+      "dday": "D-15",
+      "urgent": false,
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "OX 5문항"
+      ],
+      "hint": "정답: X · O · X · O · X",
+      "url": "https://kr.enewsstory.com/131/sub3_7.html",
+      "endDate": "2026-12-31"
+    },
+    {
+      "id": "ev_seoul_edu4all",
+      "addedAt": "2026-12-16",
+      "title": "서울시교육청×다음 「서울, 모두를 위한 기본교육」",
+      "source": "서울시교육청 · 다음 캠페인",
+      "prize": "🍗 치킨·케이크·피자 45명 · ☕ 커피 450명",
+      "dday": "D-15",
+      "urgent": false,
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "3종 참여"
+      ],
+      "hint": "EVENT01 정답: 기본·협력 / EVENT03 정답: 책임교육",
+      "url": "https://campaign.daum-kg.net/edu4all/",
+      "endDate": "2026-12-31"
     },
     {
       "id": "ev_donggu",
