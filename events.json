@@ -1,6 +1,259 @@
 {
-  "updatedAt": "2026-12-23 18:45",
+  "updatedAt": "2026-12-24 18:51",
   "events": [
+    {
+      "id": "ev_petit_blue_quiz_2026",
+      "addedAt": "2026-12-24",
+      "title": "쁘띠시그널 「김블루를 찾아라!」 이벤트",
+      "source": "쁘띠플래닛(샌드박스네트워크) · Google Form",
+      "prize": "🍗 치킨 기프티콘 10명 (문항별 각 5명)",
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "객관식 2문항",
+        "추측 정답: 2번 쁘져밤이선물남 · 성공",
+        "이름·연락처"
+      ],
+      "hint": "추측 정답: 2번 쁘져밤이선물남 · 성공 (확정 정답 아님)",
+      "url": "https://forms.gle/LVQf2VkyJsRLCFDE8",
+      "endDate": "2026-12-24",
+      "dday": "D-DAY",
+      "urgent": true
+    },
+    {
+      "id": "ev_yeongju_festival_vote_2026",
+      "addedAt": "2026-12-24",
+      "title": "「2026 당신의 영주 축제 취향은?」 투표",
+      "source": "영주시 · Google Form",
+      "prize": "☕ 투썸플레이스 5,000원권 96명",
+      "category": "quick",
+      "tags": [
+        "로그인 X",
+        "약 1분",
+        "지역 제한 없음",
+        "1인 1회"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFaB-C2s7vJQ04jhDgnQ0i5eHxaTVt_kPyiyuDzobDQScaEQ/viewform",
+      "endDate": "2026-12-24",
+      "dday": "D-DAY",
+      "urgent": true
+    },
+    {
+      "id": "ev_nmf_site_survey_2026",
+      "addedAt": "2026-12-24",
+      "title": "2026년도 국립박물관문화재단 누리집 만족도 조사",
+      "source": "국립박물관문화재단 · 네이버폼",
+      "prize": "☕ 커피 기프티콘 추첨 (인원 미공지)",
+      "category": "quick",
+      "tags": [
+        "로그인 X",
+        "약 3분",
+        "첫 방문 OK"
+      ],
+      "url": "https://form.naver.com/response/A2bCh8gFUVm",
+      "endDate": "2026-12-27",
+      "dday": "D-3",
+      "urgent": false
+    },
+    {
+      "id": "ev_seoulcouncil_puzzle_202612",
+      "addedAt": "2026-12-24",
+      "title": "월간 〈서울의회〉 12월호 웹진 가로세로 낱말 퀴즈",
+      "source": "서울특별시의회 · 웹진",
+      "prize": "🍰 투썸플레이스 떠먹는 아박+아메리카노 10명",
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "가로 3·세로 3",
+        "문제마다 힌트 기사",
+        "1인 1회"
+      ],
+      "hint": "힌트: 각 문제의 '힌트보기'로 연결된 12월호 기사에 정답 있음",
+      "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
+      "endDate": "2026-12-30",
+      "dday": "D-6",
+      "urgent": false
+    },
+    {
+      "id": "ev_moef_polarization_2026",
+      "addedAt": "2026-12-24",
+      "title": "재정경제부 양극화 완화 정책제안 공모",
+      "source": "재정경제부 · 네이버폼",
+      "prize": "🎟️ 문화상품권 2만원 상당 200명",
+      "category": "other",
+      "tags": [
+        "로그인 X",
+        "약 10분·11쪽",
+        "서술형 3문항",
+        "1인 1회·중복 제외"
+      ],
+      "url": "https://form.naver.com/response/Gd9NxO7tNxg",
+      "endDate": "2026-12-31",
+      "dday": "D-7",
+      "urgent": false
+    },
+    {
+      "id": "ev_mpm_slogan_2026",
+      "addedAt": "2026-12-24",
+      "title": "국민추천제 홍보문구 만들기 이벤트 「우리가 쓰는 국민추천제 첫 문장」",
+      "source": "인사혁신처 · 네이버폼",
+      "prize": "☕ 커피 쿠폰 1만원 165명 + 최우수 2점 10만원·우수 3점 5만원",
+      "category": "other",
+      "tags": [
+        "로그인 X",
+        "문구 창작·3쪽",
+        "대표 20자·사유 300자",
+        "국민 누구나"
+      ],
+      "url": "https://form.naver.com/response/8KdmBcTRjYg",
+      "endDate": "2026-12-31",
+      "dday": "D-7",
+      "urgent": false
+    },
+    {
+      "id": "ev_uniplus_survey_2026",
+      "addedAt": "2026-12-24",
+      "title": "통일플러스센터 홈페이지 2026년도 만족도 설문조사",
+      "source": "통일부 통일플러스센터 · 네이버폼",
+      "prize": "☕ 스타벅스 아메리카노 Tall 50명",
+      "category": "quick",
+      "tags": [
+        "로그인 X",
+        "약 4분·4쪽",
+        "전국 누구나"
+      ],
+      "url": "https://form.naver.com/response/59eD6Nhi0bG",
+      "endDate": "2026-12-31",
+      "dday": "D-7",
+      "urgent": false
+    },
+    {
+      "id": "ev_hangeul_quiz_202612",
+      "addedAt": "2026-12-24",
+      "title": "국립한글박물관 《한박웃음》 12월호 ① 소식지 읽고, 정답 맞히기",
+      "source": "국립한글박물관 · Google Form",
+      "prize": "💳 네이버페이 5,000원 20명",
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "30초 제한 3문항",
+        "공병우 박사",
+        "실패해도 재도전"
+      ],
+      "hint": "정답은 12월호 '이달의 한글문화인물'(공병우 박사) 기사에서 확인",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeofwjAnOHAH0snZfxhuxIJ7PSq3GvrReXtZ0bR1y-GbjZw8g/viewform",
+      "endDate": "2026-12-31",
+      "dday": "D-7",
+      "urgent": false
+    },
+    {
+      "id": "ev_hangeul_match_202612",
+      "addedAt": "2026-12-24",
+      "title": "국립한글박물관 《한박웃음》 12월호 ② 뒤집어라, 이달의 장면",
+      "source": "국립한글박물관 · Google Form",
+      "prize": "☕ 메가MGC커피 3,000원권 20명",
+      "category": "other",
+      "tags": [
+        "로그인 X",
+        "60초 짝맞추기 8쌍",
+        "게임 통과 후 폼 제출",
+        "실패해도 재도전"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScb0_bBp7flm82jPd8pM9F_dYQtRTWvVmS4zZui9pSPiEz8BQ/viewform",
+      "endDate": "2026-12-31",
+      "dday": "D-7",
+      "urgent": false
+    },
+    {
+      "id": "ev_busan_tourism_winter_2027",
+      "addedAt": "2026-12-24",
+      "title": "비짓부산 「올 겨울, 나에게 필요한 부산처방은?」 이벤트",
+      "source": "부산관광공사 · 네이버폼",
+      "prize": "🧺 부산 온기 꾸러미 150명 (부기 파우치·때타월·핸드타월·비누·미니 문어 괄사)",
+      "category": "quick",
+      "tags": [
+        "로그인 X",
+        "약 3분",
+        "주소 입력 필요",
+        "동일 배송지 1인만"
+      ],
+      "url": "https://form.naver.com/response/1I1QjQVzdER",
+      "endDate": "2027-01-04",
+      "dday": "D-11",
+      "urgent": false
+    },
+    {
+      "id": "ev_kigam_sns_survey_2027",
+      "addedAt": "2026-12-24",
+      "title": "KIGAM e-소식지 〈지질자원사람〉·SNS 채널 만족도조사",
+      "source": "한국지질자원연구원 · 네이버폼",
+      "prize": "💳 네이버페이 1만원 30명",
+      "category": "quick",
+      "tags": [
+        "로그인 X",
+        "약 5분·25문항",
+        "9쪽",
+        "미이용자도 OK"
+      ],
+      "url": "https://form.naver.com/response/FJ79E5yC8NY",
+      "endDate": "2027-01-07",
+      "dday": "D-14",
+      "urgent": false
+    },
+    {
+      "id": "ev_knps_newsletter_2027",
+      "addedAt": "2026-12-24",
+      "title": "한국수목원정원관리원 사보 《녹녹, 자연을 두드리다》 가을·겨울호 만족도 조사",
+      "source": "한국수목원정원관리원 · Google Form",
+      "prize": "☕ 투썸플레이스 아메리카노 20명",
+      "category": "quick",
+      "tags": [
+        "로그인 X",
+        "약 5분",
+        "5점 척도 10문항",
+        "주관식 3문항"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+      "endDate": "2027-01-08",
+      "dday": "D-15",
+      "urgent": false
+    },
+    {
+      "id": "ev_gwangmyeong_dialogue_2027",
+      "addedAt": "2026-12-24",
+      "title": "2027년 광명시 시민과의 대화 사전 설문조사",
+      "source": "광명시 · 네이버폼",
+      "prize": "☕ 커피 쿠폰 50명",
+      "category": "quick",
+      "tags": [
+        "로그인 X",
+        "약 5분·13문항",
+        "광명시 외 거주 OK",
+        "주관식 1문항"
+      ],
+      "url": "https://form.naver.com/response/j36IRASjSb",
+      "endDate": "2027-01-08",
+      "dday": "D-15",
+      "urgent": false
+    },
+    {
+      "id": "ev_biozygi_quiz_2027",
+      "addedAt": "2026-12-24",
+      "title": "국립생물자원관 《생물지기》 겨울호 이모지 퀴즈",
+      "source": "국립생물자원관 · 공식웹",
+      "prize": "🎟️ 컬쳐랜드 전국편의점금액권 2만원권 15명",
+      "category": "quiz",
+      "tags": [
+        "로그인 X",
+        "3글자 정답",
+        "이름·연락처만"
+      ],
+      "hint": "정답: 전나무",
+      "url": "https://ehistory.cafe24.com/wp/bio202612/",
+      "endDate": "2027-02-26",
+      "dday": "D-64",
+      "urgent": false
+    },
     {
       "id": "ev_sony_eco_quiz_2026",
       "addedAt": "2026-12-23",
@@ -16,8 +269,8 @@
       "hint": "정답: 1. 플라스틱 병뚜껑",
       "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u&route=shorturl",
       "endDate": "2026-12-25",
-      "dday": "D-2",
-      "urgent": false
+      "dday": "D-1",
+      "urgent": true
     },
     {
       "id": "ev_dongnae_lifelong_2026",
@@ -33,7 +286,7 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A/viewform",
       "endDate": "2026-12-24",
-      "dday": "D-1",
+      "dday": "D-DAY",
       "urgent": true
     },
     {
@@ -50,7 +303,7 @@
       ],
       "url": "https://forms.gle/UbpgAJs4McRVM9kk8",
       "endDate": "2026-12-24",
-      "dday": "D-1",
+      "dday": "D-DAY",
       "urgent": true
     },
     {
@@ -67,8 +320,8 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScN_HYGXQrI8CNnQCU7zVd4nVTwCvzFCwpv9J3-1Fo9ZurPgw/viewform",
       "endDate": "2026-12-25",
-      "dday": "D-2",
-      "urgent": false
+      "dday": "D-1",
+      "urgent": true
     },
     {
       "id": "ev_donghak_quiz_202612",
@@ -85,8 +338,8 @@
       "hint": "정답: ③ 산타 비밀 기지이다",
       "url": "https://www.1894.or.kr/main/?menu=346&mode=write&no=23",
       "endDate": "2026-12-25",
-      "dday": "D-2",
-      "urgent": false
+      "dday": "D-1",
+      "urgent": true
     },
     {
       "id": "ev_busan_econ_2026",
@@ -102,7 +355,7 @@
       ],
       "url": "https://form.naver.com/response/ACscBoq8Alf",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -119,7 +372,7 @@
       ],
       "url": "https://form.naver.com/response/OpDyFxnDr2",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -137,7 +390,7 @@
       "hint": "참여: 내 이름·별명과 같은 초성의 국악사전 인물 표제어를 찾아 링크 제출 (예: 김국악→ㄱㄱㅇ)",
       "url": "https://forms.gle/L5miwgJUDDLi67kt8",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -154,7 +407,7 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScxu1foz7vngWo5Lnc8kBQPL3QYOeDzvyoKMpp3FMWzRPANog/viewform",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -171,7 +424,7 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -189,7 +442,7 @@
       "hint": "정답: 4. 해수욕장 시설 이용료",
       "url": "https://coast.mof.go.kr/coastScene/event/quiz.do",
       "endDate": "2026-12-28",
-      "dday": "D-5",
+      "dday": "D-4",
       "urgent": false
     },
     {
@@ -205,7 +458,7 @@
       ],
       "url": "https://forms.gle/XSigYBiSt4qH7t6a8",
       "endDate": "2026-12-28",
-      "dday": "D-5",
+      "dday": "D-4",
       "urgent": false
     },
     {
@@ -222,7 +475,7 @@
       ],
       "url": "https://forms.gle/pa7EFZL894hpsiGj8",
       "endDate": "2026-12-29",
-      "dday": "D-6",
+      "dday": "D-5",
       "urgent": false
     },
     {
@@ -239,7 +492,7 @@
       ],
       "url": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA==",
       "endDate": "2026-12-30",
-      "dday": "D-7",
+      "dday": "D-6",
       "urgent": false
     },
     {
@@ -257,7 +510,7 @@
       "hint": "정답: 사회정서",
       "url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -274,7 +527,7 @@
       ],
       "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -292,7 +545,7 @@
       "hint": "정답: 가로 알파쉽·푸드뱅크 / 세로 베리밤파티·레드루돌프",
       "url": "https://www.smdnewsroom.co.kr/spc-event-2026-1210/",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -311,25 +564,8 @@
       "hint": "정답: 심근경색 · 관상동맥우회술 · 부정맥",
       "url": "https://form.naver.com/response/KhUm4JnbYck",
       "endDate": "2027-01-31",
-      "dday": "D-39",
+      "dday": "D-38",
       "urgent": false
-    },
-    {
-      "id": "ev_djtc_chatbot_2026",
-      "addedAt": "2026-12-22",
-      "title": "대전교통공사 AI 챗봇 시범운영 만족도 조사",
-      "source": "대전교통공사 · 공식웹",
-      "prize": "☕ 커피 기프티콘 50명",
-      "category": "other",
-      "tags": [
-        "로그인 X",
-        "챗봇 질문 후 설문",
-        "약 2분"
-      ],
-      "url": "https://www.djtc.kr/chatbot/",
-      "endDate": "2026-12-23",
-      "dday": "D-DAY",
-      "urgent": true
     },
     {
       "id": "ev_moe_youth_2026",
@@ -345,7 +581,7 @@
       ],
       "url": "https://campaign.daum-kg.net/shineyouth/",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -362,7 +598,7 @@
       ],
       "url": "https://form.naver.com/response/12Gs1ftPefJ",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -380,7 +616,7 @@
       ],
       "url": "https://form.naver.com/response/AfJ4VwFUBhq",
       "endDate": "2026-12-29",
-      "dday": "D-6",
+      "dday": "D-5",
       "urgent": false
     },
     {
@@ -398,7 +634,7 @@
       "hint": "정답: 앤트로픽",
       "url": "https://www.aceetf.co.kr/cs/notice/7544",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -416,7 +652,7 @@
       "hint": "정답: 3. 2030년 (유보통합 완성 목표 시점)",
       "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -434,7 +670,7 @@
       ],
       "url": "https://kstat.surveys.kr/2026/P26120804/index.asp?ResType=4D4302D4F0",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -451,24 +687,8 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
-    },
-    {
-      "id": "ev_hwaseong_yt_2026",
-      "addedAt": "2026-12-21",
-      "title": "2026 화성시 유튜브 채널 만족도 조사",
-      "source": "화성특례시 · Google Form",
-      "prize": "☕ 투썸 아이스 아메리카노 50명",
-      "category": "quick",
-      "tags": [
-        "로그인 X",
-        "약 3분 설문"
-      ],
-      "url": "https://forms.gle/97qz8w3H4MkKfDMm7",
-      "endDate": "2026-12-23",
-      "dday": "D-DAY",
-      "urgent": true
     },
     {
       "id": "ev_mafra_data_2026",
@@ -484,7 +704,7 @@
       ],
       "url": "https://forms.gle/XTnEtYx66NSn94hB6",
       "endDate": "2026-12-24",
-      "dday": "D-1",
+      "dday": "D-DAY",
       "urgent": true
     },
     {
@@ -501,7 +721,7 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
       "endDate": "2026-12-26",
-      "dday": "D-3",
+      "dday": "D-2",
       "urgent": false
     },
     {
@@ -517,7 +737,7 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ/viewform",
       "endDate": "2026-12-26",
-      "dday": "D-3",
+      "dday": "D-2",
       "urgent": false
     },
     {
@@ -534,7 +754,7 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -551,7 +771,7 @@
       ],
       "url": "https://form.drugsafe.or.kr/v/lPACrd9aG38LAVw86CJQ",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -567,7 +787,7 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
       "endDate": "2026-12-27",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false
     },
     {
@@ -585,7 +805,7 @@
       "hint": "정답: ② 옥구서부수리조합",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -601,41 +821,8 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
-    },
-    {
-      "id": "ev_kca_inno_2026",
-      "addedAt": "2026-12-20",
-      "title": "2026년 KCA 혁신과제 국민 체감도 조사",
-      "source": "한국소비자원 · 네이버폼",
-      "prize": "🎫 디지털 온누리상품권 2만원 60명",
-      "category": "other",
-      "tags": [
-        "로그인 X",
-        "7단계 설문"
-      ],
-      "url": "https://form.naver.com/response/78Jo0sCkMwQ",
-      "endDate": "2026-12-23",
-      "dday": "D-DAY",
-      "urgent": true
-    },
-    {
-      "id": "ev_kywa_global_2026",
-      "addedAt": "2026-12-20",
-      "title": "청소년 글로벌 역량강화 사업 인지도 및 수요조사",
-      "source": "한국청소년활동진흥원 · 네이버폼",
-      "prize": "🏪 편의점 5,000원권 100명",
-      "category": "quick",
-      "tags": [
-        "로그인 X",
-        "8단계 설문",
-        "약 3~5분"
-      ],
-      "url": "https://form.naver.com/response/FolmPOA1eyh",
-      "endDate": "2026-12-23",
-      "dday": "D-DAY",
-      "urgent": true
     },
     {
       "id": "ev_nps206_voice",
@@ -650,8 +837,8 @@
       ],
       "url": "https://form.naver.com/response/Hm4WTfHaRAH",
       "endDate": "2026-12-25",
-      "dday": "D-2",
-      "urgent": false
+      "dday": "D-1",
+      "urgent": true
     },
     {
       "id": "ev_suncheon_2026",
@@ -667,7 +854,7 @@
       ],
       "url": "https://form.naver.com/response/KR6kMKBvSHQ",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -683,7 +870,7 @@
       ],
       "url": "https://airkorea.or.kr/web/eventPopup",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -700,7 +887,7 @@
       "hint": "정답: 가로 탄소국경조정제도 · 세로 탄소누출 · 4번 ④ 캐나다의 미국산 철강·알루미늄 수입 확대 정책",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
     },
     {
@@ -717,24 +904,8 @@
       ],
       "url": "https://form.naver.com/response/93VwNrsR5CR",
       "endDate": "2026-12-31",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false
-    },
-    {
-      "id": "ev_kca_2026",
-      "addedAt": "2026-12-19",
-      "title": "2026 KCA 국정과제 국민체감도 설문조사",
-      "source": "한국소비자원 · 네이버폼",
-      "prize": "🎫 디지털 온누리상품권 2만원 50명",
-      "dday": "D-DAY",
-      "urgent": true,
-      "category": "other",
-      "tags": [
-        "로그인 X",
-        "15문항 설문"
-      ],
-      "url": "https://form.naver.com/response/IT7o18tHJUg",
-      "endDate": "2026-12-23"
     },
     {
       "id": "ev_kspo_brand",
@@ -742,7 +913,7 @@
       "title": "2026 경륜·경정 브랜드 공감도 조사",
       "source": "국민체육진흥공단 · 네이버폼",
       "prize": "💳 네이버페이 5,000원 200명",
-      "dday": "D-1",
+      "dday": "D-DAY",
       "urgent": true,
       "category": "quick",
       "tags": [
@@ -758,7 +929,7 @@
       "title": "SH 청렴일보 - 도전! 시민 팩트체커 퀴즈",
       "source": "서울주택도시개발공사(SH) · 네이버폼",
       "prize": "☕ 커피 기프티콘 100명",
-      "dday": "D-1",
+      "dday": "D-DAY",
       "urgent": true,
       "category": "quiz",
       "tags": [
@@ -775,7 +946,7 @@
       "title": "2026년 기획예산처 정책 MVP 국민투표",
       "source": "기획예산처 · 공식웹",
       "prize": "🎁 2만원 상당 기프티콘 100명",
-      "dday": "D-1",
+      "dday": "D-DAY",
       "urgent": true,
       "category": "quick",
       "tags": [
@@ -792,8 +963,8 @@
       "title": "국민연금 웹진 206호 초성 퀴즈",
       "source": "국민연금공단 · 공식웹",
       "prize": "☕ 커피 기프티콘 15명",
-      "dday": "D-2",
-      "urgent": false,
+      "dday": "D-1",
+      "urgent": true,
       "category": "quiz",
       "tags": [
         "로그인 X",
@@ -809,8 +980,8 @@
       "title": "동학농민혁명기념재단 소식지 「녹두꽃」 설문",
       "source": "동학농민혁명기념재단 · 네이버폼",
       "prize": "🍔 맘스터치 15명",
-      "dday": "D-2",
-      "urgent": false,
+      "dday": "D-1",
+      "urgent": true,
       "category": "quick",
       "tags": [
         "로그인 X",
@@ -825,7 +996,7 @@
       "title": "12월 제주 관광 데이터 한 판! 설문 퀴즈",
       "source": "제주관광공사 · 네이버폼",
       "prize": "💳 네이버페이 1만원 50명",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false,
       "category": "quiz",
       "tags": [
@@ -842,7 +1013,7 @@
       "title": "강남문화재단 12월 홍보 이벤트 만족도 조사",
       "source": "강남문화재단 · 네이버폼",
       "prize": "🎁 모바일 기프티콘 127명",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false,
       "category": "quick",
       "tags": [
@@ -859,7 +1030,7 @@
       "title": "원-윈도우 홈페이지 만족도 설문조사",
       "source": "한국지능정보사회진흥원(NIA) · Google Form",
       "prize": "🎁 모바일 상품권 5천원 100명",
-      "dday": "D-4",
+      "dday": "D-3",
       "urgent": false,
       "category": "quick",
       "tags": [
@@ -875,7 +1046,7 @@
       "title": "2026 코레일 베스트 서비스 국민투표",
       "source": "한국철도공사 · 네이버폼",
       "prize": "☕ 아메리카노 500명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "quick",
       "tags": [
@@ -892,7 +1063,7 @@
       "title": "TS매거진 겨울호 「오늘도 무사고」 안전수칙 퀴즈",
       "source": "한국교통안전공단 · Google Form",
       "prize": "🎒 TS 여행용 파우치 50명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "quiz",
       "tags": [
@@ -910,7 +1081,7 @@
       "title": "〈국가정상화 프로젝트〉 캠페인 만족도 조사",
       "source": "대한민국 정부 · 네이버폼",
       "prize": "🎁 장보기 1만·문상 5천·편의점 2천 200명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "other",
       "tags": [
@@ -926,7 +1097,7 @@
       "title": "국가철도공단 「철길로 미래로」 OX 퀴즈",
       "source": "국가철도공단 · 공식웹",
       "prize": "💳 네이버페이 2만원권 10명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "quiz",
       "tags": [
@@ -943,7 +1114,7 @@
       "title": "서울시교육청×다음 「서울, 모두를 위한 기본교육」",
       "source": "서울시교육청 · 다음 캠페인",
       "prize": "🍗 치킨·케이크·피자 45명 · ☕ 커피 450명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "quiz",
       "tags": [
@@ -960,7 +1131,7 @@
       "title": "한전 「전력을 다해 맞혀라」 전력퀴즈 2차",
       "source": "한국전력공사 · 공식웹",
       "prize": "☕ 투썸 아메리카노 100명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "quiz",
       "tags": [
@@ -977,7 +1148,7 @@
       "title": "국민연금 웹진 206호 OX 퀴즈",
       "source": "국민연금공단 · 네이버폼",
       "prize": "🏪 편의점 기프티콘 15명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "quiz",
       "tags": [
@@ -994,7 +1165,7 @@
       "title": "성인지통계 12월 퀴즈",
       "source": "한국여성정책연구원 · 공식웹",
       "prize": "🎟️ 문화상품권 30명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "quiz",
       "tags": [
@@ -1011,7 +1182,7 @@
       "title": "서울시×카카오 「오늘밤 서울은」",
       "source": "서울시 · 다음 캠페인",
       "prize": "🍗 교촌·도미노·배스킨·GS25 480명",
-      "dday": "D-8",
+      "dday": "D-7",
       "urgent": false,
       "category": "other",
       "tags": [
